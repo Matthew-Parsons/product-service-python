@@ -1,0 +1,4 @@
+Libraries required:
+- flask
+- flask_cors
+- dotenv
